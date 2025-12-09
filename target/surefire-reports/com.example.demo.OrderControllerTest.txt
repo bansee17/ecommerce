@@ -1,0 +1,65 @@
+-------------------------------------------------------------------------------
+Test set: com.example.demo.OrderControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 0.139 s <<< FAILURE! -- in com.example.demo.OrderControllerTest
+com.example.demo.OrderControllerTest.testUpdateOrder -- Time elapsed: 0.021 s <<< ERROR!
+java.lang.NullPointerException: instant
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.OffsetDateTime.ofInstant(OffsetDateTime.java:327)
+	at com.example.demo.order.factory.RestOrderFactory.lambda$buildRestOrder$0(RestOrderFactory.java:23)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at com.example.demo.order.factory.RestOrderFactory.buildRestOrder(RestOrderFactory.java:19)
+	at com.example.demo.order.OrderController.updateOrder(OrderController.java:49)
+	at com.example.demo.OrderControllerTest.testUpdateOrder(OrderControllerTest.java:83)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.example.demo.OrderControllerTest.testCreateOrder -- Time elapsed: 0.009 s <<< ERROR!
+java.lang.NullPointerException: instant
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.OffsetDateTime.ofInstant(OffsetDateTime.java:327)
+	at com.example.demo.order.factory.RestOrderFactory.lambda$buildRestOrder$0(RestOrderFactory.java:23)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at com.example.demo.order.factory.RestOrderFactory.buildRestOrder(RestOrderFactory.java:19)
+	at com.example.demo.order.OrderController.createOrder(OrderController.java:43)
+	at com.example.demo.OrderControllerTest.testCreateOrder(OrderControllerTest.java:66)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.example.demo.OrderControllerTest.testGetAllOrders -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.NullPointerException: instant
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.OffsetDateTime.ofInstant(OffsetDateTime.java:327)
+	at com.example.demo.order.factory.RestOrderFactory.lambda$buildRestOrder$0(RestOrderFactory.java:23)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at com.example.demo.order.factory.RestOrderFactory.buildRestOrder(RestOrderFactory.java:19)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.AbstractList$RandomAccessSpliterator.forEachRemaining(AbstractList.java:722)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:575)
+	at java.base/java.util.stream.AbstractPipeline.evaluateToArrayNode(AbstractPipeline.java:260)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:616)
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:622)
+	at java.base/java.util.stream.ReferencePipeline.toList(ReferencePipeline.java:627)
+	at com.example.demo.order.OrderController.getAllOrders(OrderController.java:36)
+	at com.example.demo.OrderControllerTest.testGetAllOrders(OrderControllerTest.java:50)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.example.demo.OrderControllerTest.testGetOrderById -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.NullPointerException: instant
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.OffsetDateTime.ofInstant(OffsetDateTime.java:327)
+	at com.example.demo.order.factory.RestOrderFactory.lambda$buildRestOrder$0(RestOrderFactory.java:23)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at com.example.demo.order.factory.RestOrderFactory.buildRestOrder(RestOrderFactory.java:19)
+	at com.example.demo.order.OrderController.getOrderById(OrderController.java:28)
+	at com.example.demo.OrderControllerTest.testGetOrderById(OrderControllerTest.java:37)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

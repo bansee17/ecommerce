@@ -1,0 +1,10 @@
+com\example\demo\authentication\AuthServiceImplementationTest.class
+com\example\demo\ItemControllerTest.class
+com\example\demo\DemoApplicationTests.class
+com\example\demo\OrderServiceImplementationTest.class
+com\example\demo\security\JwtUtilTest.class
+com\example\demo\ItemServiceImplementationTest.class
+com\example\demo\authentication\CustomUserDetailsServiceTest.class
+com\example\demo\OrderControllerTest.class
+com\example\demo\authentication\AuthenticationControllerTest.class
+com\example\demo\security\AuthUtilTest.class
